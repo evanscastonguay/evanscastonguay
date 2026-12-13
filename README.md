@@ -10,5 +10,4 @@ breaks — structure over hype.
 - 💼 LinkedIn: https://www.linkedin.com/in/evans-castonguay-a1a2b6/
 
 Current focus: making coding agents reliable. See
-[agentic-problem-solving](https://github.com/evanscastonguay/agentic-problem-solving)
-and [skills](https://github.com/evanscastonguay/skills).
+[skills](https://github.com/evanscastonguay/skills).
